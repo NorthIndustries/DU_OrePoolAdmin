@@ -1,0 +1,20 @@
+# DU_OrePoolAdmin Requirements
+# This project uses only Python standard library modules
+
+# Python version requirement
+# Python >= 3.6
+
+# No external dependencies required!
+# The following modules are used from Python standard library:
+# - json
+# - os
+# - sys
+# - argparse
+# - pathlib
+# - subprocess (for examples)
+# - random (for ChangeOrePools.py)
+
+# If you want to add additional features, you might consider:
+# - colorama (for colored terminal output)
+# - click (for enhanced CLI)
+# - rich (for better formatted output)
