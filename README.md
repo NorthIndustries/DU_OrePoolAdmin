@@ -4,13 +4,13 @@ A comprehensive administrative tool for managing ore pools in Dual Universe (MyD
 
 ## Features
 
-- ** Tile Query**: Check what ores are present on any specific tile
-- ** Add Ore Types**: Add new ore types to planets with all tiles initialized to 0
-- ** Remove Ore Types**: Remove ore types from planets with confirmation
-- ** Set Ore Amounts**: Change the amount of a specific ore on a specific tile
-- ** List Operations**: List ore types, tiles with ore, and comprehensive planet information
-- ** Safety Features**: Automatic backups and comprehensive error handling
-- ** Statistics**: Detailed information about ore distribution across planets
+- **Tile Query**: Check what ores are present on any specific tile
+- **Add Ore Types**: Add new ore types to planets with all tiles initialized to 0
+- **Remove Ore Types**: Remove ore types from planets with confirmation
+- **Set Ore Amounts**: Change the amount of a specific ore on a specific tile
+- **List Operations**: List ore types, tiles with ore, and comprehensive planet information
+- **Safety Features**: Automatic backups and comprehensive error handling
+- **Statistics**: Detailed information about ore distribution across planets
 
 ## Installation
 
